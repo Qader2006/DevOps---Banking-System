@@ -26,3 +26,22 @@ The development process will be:
 - fix/ - Bug fixes
 - docs/ - Documentation
 - test/ - Testing
+
+## Unit Testing and Test Coverage
+
+Unit tests were created using Python's unittest module.
+
+Coverage.py was used to measure test coverage.
+
+The initial coverage was 95%. An additional test was
+added for invalid withdrawal inputs, increasing
+statement coverage to 100%.
+
+To run the unit tests:
+
+    py -m unittest -v
+
+To measure test coverage:
+
+    py -m coverage run --source=bank_account -m unittest
+    py -m coverage report -m

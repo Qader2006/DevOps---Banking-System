@@ -41,3 +41,8 @@ class TestBankAccount(unittest.TestCase):
     def test_zero_deposit(self):
         account = BankAccount("John", 100)
         self.assertFalse(account.deposit(0))
+
+    def test_invalid_withdrawal(self):
+        account = BankAccount("John", 100)
+        self.assertFalse(account.withdraw("hello"))
+        self.assertEqual(account.get_balance(), 100)

@@ -45,3 +45,14 @@ To measure test coverage:
 
     py -m coverage run --source=bank_account -m unittest
     py -m coverage report -m
+
+## Automatic Code Documentation
+
+Python's built-in Pydoc module is used to automatically
+generate documentation from the class and method docstrings.
+
+To generate the HTML documentation:
+
+    py -m pydoc -w bank_account
+
+Open bank_account.html in a web browser to view it.

@@ -7,10 +7,20 @@ class BankAccount:
         return self.balance
 
     def deposit(self, amount):
+        if not isinstance(amount, (int, float)) or isinstance(amount, bool):
+            return False
+
+        if amount <= 0:
+            return False
+
         self.balance += amount
+        return True
 
     def withdraw(self, amount):
-        if amount > self.balance:
+        if not isinstance(amount, (int, float)) or isinstance(amount, bool):
+            return False
+
+        if amount <= 0 or amount > self.balance:
             return False
 
         self.balance -= amount

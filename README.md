@@ -56,3 +56,21 @@ To generate the HTML documentation:
     py -m pydoc -w bank_account
 
 Open bank_account.html in a web browser to view it.
+
+## Code Linting
+
+Flake8 is used to check Python code for formatting
+issues and coding standards.
+
+The initial linting check identified 11 formatting
+issues, which were corrected.
+
+To install Flake8:
+
+    py -m pip install flake8
+
+To run linting:
+
+    py -m flake8 bank_account.py test_bank_account.py
+
+No output indicates that all linting checks have passed.

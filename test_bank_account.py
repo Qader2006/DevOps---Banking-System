@@ -8,7 +8,6 @@ class TestBankAccount(unittest.TestCase):
         account = BankAccount("John", 100)
         self.assertEqual(account.get_balance(), 100)
 
-
     def test_deposit(self):
         account = BankAccount("John", 100)
         account.deposit(50)
